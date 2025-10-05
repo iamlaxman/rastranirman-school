@@ -1,0 +1,21 @@
+{
+  "name": "Rastranirman Secondary School",
+  "short_name": "Rastranirman School",
+  "description": "Rastranirman Secondary School in Itahara, Ratuwamai-10, Morang, Nepal. Providing quality education from Nursery to Grade 12 since 2054 B.S.",
+  "icons": [
+    {
+      "src": "/favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#2e7d32",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/"
+}

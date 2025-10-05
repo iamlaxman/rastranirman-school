@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rastranirman.edu.np/sitemap.xml
+
+# Prevent crawling of unnecessary files
+Disallow: /favicon/
